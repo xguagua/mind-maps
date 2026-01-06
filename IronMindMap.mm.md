@@ -4,6 +4,10 @@
 
 - 方程式中物质的状态：$\mathrm{(g)}$ 表示气态,$\mathrm{(l)}$ 表示液态,$\mathrm{(s)}$ 表示固态
 
+## 位置
+
+- 第四周期 VIII 族，相对原子质量为 $56$
+
 ## 分布
 
 - 可以以单质的形式存在
@@ -41,8 +45,31 @@
 - 均不溶于水，也不与水反应，可以与酸发生反应生成对应价态的铁盐
     - $\mathrm{FeO + 2H ^ + \xlongequal{} Fe ^ {2+} + H _ 2 O}$
     - $\mathrm{Fe _ 3 O _ 4 + 8 H ^ + \xlongequal{} Fe ^ {2+} + 2Fe ^ {3+} + 4 H _ 2 O}$
-    - $\mathrm{Fe _ 2 O _ 3 + 2H ^ + \xlongequal{} 2Fe ^ {3+} + 3H _ 2 O}$
+    - $\mathrm{Fe _ 2 O _ 3 + 6H ^ + \xlongequal{} 2Fe ^ {3+} + 3H _ 2 O}$
 
 ## 铁的氢氧化物
 
-- 同样有两种：$\mathrm{Fe(OH) _ 2}$ 和 $\mathrm{Fe(OH) _ 3}$
+- 同样有两种：$\mathrm{Fe(OH) _ 2}$ 和 $\mathrm{Fe(OH) _ 3}$，可以通过在对应价态的盐溶液中加入碱制得
+- $\mathrm{Fe(OH) _ 2}$ 是一种白色的物质，不稳定，会被氧气氧化为 $\mathrm{Fe(OH) _ 3}$，反应方程式为 $\mathrm{4Fe(OH) _ 2 + O _ 2 + 2 H _ 2 O \xlongequal{} 4 Fe(OH) _ 3}$
+    - 向 $\mathrm{FeSO _ 4}$ 溶液中加入 $\mathrm{NaOH}$ 实验：生成白色沉淀，随后迅速变为**灰绿色**，最后变为红褐色
+    - 可以通过用苯液封等方式隔绝氧气以在较长时间内看到白色沉淀
+- $\mathrm{Fe(OH) _ 3}$ 在加热时会失去水，生成 $\mathrm{Fe _ 2 O _ 3}$：$\mathrm{2Fe(OH) _ 3 \xlongequal{\triangle} Fe _ 2 O _ 3 + 3 H _ 2 O}$
+
+## 铁离子的检验
+
+- 加入 $\mathrm{KSCN}$ 溶液，若存在 $\mathrm{Fe ^ {3+}}$ 则溶液变为红色：$\mathrm{Fe ^ {3+} + 3 SCN ^ - \xrightleftharpoons{} Fe(SCN) _ 3}$
+- 在排除还原性离子的干扰后，可以通过加入氧化剂氧化 $\mathrm{Fe ^ {2+}}$ 后检验 $\mathrm{Fe ^ {3+}}$ 的方法来间接检测 $\mathrm{Fe ^ {2+}}$
+- 在排除还原性离子的干扰后，可以通过酸性 $\mathrm{KMnO _ 4}$ 溶液来检测，现象为溶液的紫色褪去
+
+## 与铁相关的氧化还原反应
+
+- $\mathrm{Fe ^ {3+}}$ 被还原：$\mathrm{Fe + 2 Fe ^ {3+} \xlongequal{} 3 Fe ^ {2+}}$
+- $\mathrm{Fe ^ {2+}}$ 被氧化：$\mathrm{2Fe ^ {2+} + Cl _ 2 \xlongequal{} 2 Fe ^ {3+} + 2 Cl ^ -}$
+- 化学蚀刻电路板：$\mathrm{2 Fe ^ {3+} + Cu \xlongequal{} 2 Fe ^ {2+} + Cu ^ {2+}}$
+- 实验：铁及其化合物的性质
+    - 铁的还原性：$\mathrm{Cu ^ {2+} + Fe \xlongequal{} Cu + Fe ^ {2+}}$
+    - 铁盐的氧化性：$\mathrm{2Fe ^ {3+} + 2I ^ - \xlongequal{} 2Fe ^ {2+} + I _ 2 \downarrow}$
+    - 亚铁盐的氧化性：$\mathrm{Fe ^ {2+} + Zn \xlongequal{} Fe + Zn ^ {2+}}$
+    - 亚铁盐的还原性：$\mathrm{5 Fe ^ {2+} + MnO _ 4 ^ - +8 H ^ + \xlongequal{} 5 Fe ^ {3+} + Mn ^ {2+} + 4 H _ 2 O}$
+        - 注意事项：$\mathrm{KMnO _ 4}$ 溶液需要加稀硫酸酸化，且本实验不能用含其他还原性离子的亚铁盐（如 $\mathrm{FeCl _ 2}$），否则会干扰实验结果
+- $\mathrm{Fe ^ {3+}}$ 加入还原剂可以转化为 $\mathrm{Fe ^ {2+}}$，$\mathrm{Fe ^ {2+}}$ 加入氧化剂可以转化为 $\mathrm{Fe ^ {3+}}$
